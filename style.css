@@ -1,0 +1,178 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background: #fff8e1; /* vàng nhẹ */
+    color: #333; /* chữ đen */
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fffbea;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+/* Input Form */
+.inputForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.inputForm input {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    flex: 1 1 200px;
+    transition: all 0.3s;
+    background: #fffbe6; /* vàng nhạt */
+    color: #333;
+}
+
+.inputForm input:focus {
+    outline: none;
+    border-color: #fdd835; /* vàng đậm */
+    box-shadow: 0 0 5px rgba(253, 216, 53, 0.5);
+}
+
+.inputForm button {
+    padding: 10px 20px;
+    background: #fdd835; /* vàng đậm */
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.inputForm button:hover {
+    background: #fbc02d; /* vàng đậm hơn */
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 20px;
+}
+
+thead {
+    background: #fdd835; /* vàng đậm */
+    color: #000;
+}
+
+thead th {
+    padding: 12px 15px;
+    font-size: 1rem;
+}
+
+tbody tr {
+    background: #fffbe6; /* vàng nhạt */
+    transition: all 0.3s;
+}
+
+tbody tr:nth-child(even) {
+    background: #fff3cc; /* vàng nhạt khác */
+}
+
+tbody tr:hover {
+    background: #ffe066; /* vàng sáng khi hover */
+}
+
+tbody td {
+    padding: 12px 10px;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Actions buttons */
+button.editBtn, button.deleteBtn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+    margin: 0 2px;
+    font-size: 0.85rem;
+    transition: all 0.3s;
+}
+
+button.editBtn {
+    background: #333; /* đen */
+}
+
+button.editBtn:hover {
+    background: #000;
+}
+
+button.deleteBtn {
+    background: #ff7043; /* cam nhạt */
+}
+
+button.deleteBtn:hover {
+    background: #e64a19; /* cam đậm */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .inputForm {
+        flex-direction: column;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 15px;
+        border-radius: 10px;
+        padding: 10px;
+        background: #fffbe6;
+    }
+
+    tbody td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    tbody td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        width: 45%;
+        padding-left: 5px;
+        font-weight: bold;
+        text-align: left;
+        color: #333;
+    }
+}
